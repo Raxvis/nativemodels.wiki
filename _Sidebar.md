@@ -4,14 +4,14 @@
 
 [Datatypes](./Datatypes)
 
--   [Array Type](./datatypes/array)
--   [Boolean Type](./datatypes/boolean)
--   [Computed Type](./datatypes/computed)
--   [Date Type](./datatypes/date)
--   [Float Type](./datatypes/float)
--   [Int Type](./datatypes/int)
--   [Object Type](./datatypes/object)
--   [String Type](./datatypes/string)
+-   [Array Type](./array)
+-   [Boolean Type](./boolean)
+-   [Computed Type](./computed)
+-   [Date Type](./date)
+-   [Float Type](./float)
+-   [Int Type](./int)
+-   [Object Type](./object)
+-   [String Type](./string)
 
 [Customtypes](./Customtypes)
 
