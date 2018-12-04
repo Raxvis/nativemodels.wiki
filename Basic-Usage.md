@@ -1,5 +1,3 @@
-# Basic Usage
-
 ```js
 import { createModel } from 'nativemodels';
 import { string } from 'nativemodels/datatypes';

@@ -1,5 +1,3 @@
-## Array
-
 Array provides an array of types. These can be any other data type or custom type.
 
 ```js

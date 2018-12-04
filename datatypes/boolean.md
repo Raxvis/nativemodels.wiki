@@ -1,5 +1,3 @@
-## Boolean
-
 Boolean coerces the value passed into to be a Boolean.
 
 ```js

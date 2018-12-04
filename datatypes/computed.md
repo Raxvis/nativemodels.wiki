@@ -1,5 +1,3 @@
-## Computed
-
 The Computed allows you to pass a function which is executed when you access the key on the object. This function is passed the record upon key access.
 
 ```js

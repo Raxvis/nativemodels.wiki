@@ -1,5 +1,3 @@
-# Intro to NativeModels
-
 NativeModels provides a way to map objects in a clean and typed way. The main goal is to ensure runtime type checking and consistent models for APIs.
 
 Inspiration from [http://objectmodel.js.org/](http://objectmodel.js.org/) and [https://www.npmjs.com/package/prop-types](https://www.npmjs.com/package/prop-types)

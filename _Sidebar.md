@@ -4,23 +4,23 @@
 
 [Datatypes](./Datatypes)
 
--   [Array Type](./array)
--   [Boolean Type](./boolean)
--   [Computed Type](./computed)
--   [Date Type](./date)
--   [Float Type](./float)
--   [Int Type](./int)
--   [Object Type](./object)
--   [String Type](./string)
+-   [Array Type](./Array)
+-   [Boolean Type](./Boolean)
+-   [Computed Type](./Computed)
+-   [Date Type](./Date)
+-   [Float Type](./Float)
+-   [Int Type](./Int)
+-   [Object Type](./Object)
+-   [String Type](./String)
 
 [Customtypes](./Customtypes)
 
--   [Email Type](./customtypes/email)
--   [Enumerable Type](./customtypes/enumerable)
--   [Guid Type](./customtypes/guid)
--   [Phone Type](./customtypes/phone)
--   [Regex Type](./customtypes/regex)
--   [Url Type](./customtypes/url)
+-   [Email Type](./Email)
+-   [Enumerable Type](./Enumerable)
+-   [Guid Type](./Guid)
+-   [Phone Type](./Phone)
+-   [Regex Type](./Regex)
+-   [Url Type](./Url)
 
 [Async](./Async)
 

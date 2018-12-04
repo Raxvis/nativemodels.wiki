@@ -1,5 +1,3 @@
-# Data Types
-
 Data types are the primitive types native to Javascript (with the exception of the computed data type). These are used to define a schema. They can be extended and overwritten to create custom types such as email, url or others.
 
 ## Extending
