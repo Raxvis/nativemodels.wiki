@@ -1,12 +1,27 @@
-[02 Basic Usage](./02.basic_usage)
+[Home](./Home)
 
-[03 Datatypes](./03.datatypes)
-* [Array Type](./datatypes/array)
-* [Boolean Type](./datatypes/boolean)
-* [Computed Type](./datatypes/computed)
+[Basic Usage](./Basic-Usage)
 
-[04 Customtypes](./04.customtypes)
+[Datatypes](./Datatypes)
 
-[05 Async](./05.async)
+-   [Array Type](./datatypes/array)
+-   [Boolean Type](./datatypes/boolean)
+-   [Computed Type](./datatypes/computed)
+-   [Date Type](./datatypes/date)
+-   [Float Type](./datatypes/float)
+-   [Int Type](./datatypes/int)
+-   [Object Type](./datatypes/object)
+-   [String Type](./datatypes/string)
 
-[06 Extending Types](./06.extending_types)
+[Customtypes](./Customtypes)
+
+-   [Email Type](./customtypes/email)
+-   [Enumerable Type](./customtypes/enumerable)
+-   [Guid Type](./customtypes/guid)
+-   [Phone Type](./customtypes/phone)
+-   [Regex Type](./customtypes/regex)
+-   [Url Type](./customtypes/url)
+
+[Async](./Async)
+
+[Extending Types](./Extending-Types)
