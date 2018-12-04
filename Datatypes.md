@@ -25,38 +25,4 @@ const guid = () =>
 module.exports = guid;
 ```
 
-More information on extending can be found here: [Extending Types](./06.extending_types.md)
-
-## Array
-
-[Array Type](./datatypes/array.md)
-
-## Boolean
-
-[Boolean Type](./datatypes/boolean.md)
-
-## Computed
-
-[Computed Type](./datatypes/computed.md)
-
-## Date
-
-[Date Type](./datatypes/date.md)
-
-## Float
-
-[Float Type](./datatypes/float.md)
-
-## Int
-
-[Int Type](./datatypes/int.md)
-
-## Object
-
-[Object Type](./datatypes/object.md)
-
-## String
-
-[String Type](./datatypes/string.md)
-
-[CustomTypes](./04.customtypes.md)
+More information on extending can be found here: [Extending Types](./Extending-Types)

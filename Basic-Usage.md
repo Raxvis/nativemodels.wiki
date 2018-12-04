@@ -79,4 +79,3 @@ const janeDoe = userModel({
 // => { firstName: 'Jane', lastName: 'Doe', fullName: 'Jane Doe', ...}
 ```
 
-[Datatypes](./03.datatypes.md)
