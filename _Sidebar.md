@@ -1,1 +1,1 @@
-[02 Basic Usage](https://github.com/Prefinem/nativemodels/wiki/02.basic_usage)
+[02 Basic Usage](./02.basic_usage)
